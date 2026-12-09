@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Append-only academic and course events with validated payloads and tamper-evident integrity.">
+  <title>Education Event Ledger | ECO-SYS</title>
+  <style>
+    :root{color-scheme:dark;--bg:#08131f;--panel:#102131;--line:#244156;--text:#eaf3f7;--muted:#a9bfca;--accent:#50d6ae;font-family:Inter,system-ui,sans-serif}
+    *{box-sizing:border-box}body{margin:0;background:radial-gradient(ellipse at 12% 0,#153c42 0,transparent 36rem),var(--bg);color:var(--text);line-height:1.6}
+    main{max-width:980px;margin:auto;padding:64px 24px}.eyebrow{color:var(--accent);font-weight:700;letter-spacing:.13em;text-transform:uppercase;font-size:.78rem}
+    h1{font-size:clamp(2.4rem,7vw,4.6rem);line-height:1.04;max-width:760px;margin:14px 0}.lead{font-size:1.2rem;color:var(--muted);max-width:730px}
+    .actions{display:flex;gap:12px;flex-wrap:wrap;margin:28px 0 42px}.button{border:1px solid var(--line);border-radius:8px;padding:10px 15px;color:var(--text);text-decoration:none}.primary{background:var(--accent);border-color:var(--accent);color:#08231d;font-weight:750}
+    .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:16px}.card{background:linear-gradient(145deg,#122738,#0d1d2b);border:1px solid var(--line);border-radius:14px;padding:22px}.card h2{font-size:1.15rem;margin:0 0 8px}.card p{margin:0;color:var(--muted)}code{color:#b4f2dc;background:#091822;border-radius:4px;padding:2px 5px}
+    .event-list{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}.event-list code{font-size:.84rem;padding:6px 9px}.note{margin-top:22px;color:var(--muted);font-size:.92rem}footer{margin-top:48px;color:var(--muted);font-size:.9rem}
+  </style>
+</head>
+<body>
+<main>
+  <div class="eyebrow">ECO-SYS · Education operations</div>
+  <h1>Education Event Ledger</h1>
+  <p class="lead">A local, append-only record of the moments that matter across academic programs: enrollment, course progress, cohorts, assessments, and published learning resources.</p>
+  <div class="actions">
+    <a class="button primary" href="https://github.com/simoouahbiGHALINOA/eco-education-event-ledger">Explore the repository</a>
+    <a class="button" href="architecture.md">Read the architecture</a>
+  </div>
+  <section class="grid" aria-label="Ledger capabilities">
+    <article class="card"><h2>Validated academic events</h2><p>Typed lifecycle events require entity references, timezone-aware timestamps, and valid course or cohort relationships.</p></article>
+    <article class="card"><h2>Append-only history</h2><p>SQLite sequences each event in a write-locked transaction; corrections belong in a new event, not an edit.</p></article>
+    <article class="card"><h2>Integrity verification</h2><p>Canonical JSON and SHA-256 links let a verifier detect changed payloads, gaps, and broken chain history.</p></article>
+  </section>
+  <section class="card" style="margin-top:16px">
+    <h2>Education event vocabulary</h2>
+    <div class="event-list">
+      <code>course.created</code><code>course.updated</code><code>learner.enrolled</code><code>course.completed</code>
+      <code>cohort.created</code><code>cohort.enrolled</code><code>assessment.recorded</code><code>resource.published</code>
+    </div>
+    <p class="note">Python 3.11+ · SQLite · Standard library · Offline-first. Hash chaining provides tamper evidence, not protection from a privileged actor who can rewrite the complete database.</p>
+  </section>
+  <footer>Built for auditable education operations · <a href="https://github.com/simoouahbiGHALINOA" style="color:var(--accent)">ECO-SYS on GitHub</a></footer>
+</main>
+</body>
+</html>

@@ -1,24 +1,23 @@
-"""Run a synthetic activity ledger example."""
+"""Run an in-memory education event ledger example."""
 
-import gc
-import os
-from tempfile import mkstemp
+import json
 
 from . import EcoEducationEventLedgerStore
 
 
 def main() -> None:
-    descriptor, database = mkstemp(suffix=".sqlite")
-    os.close(descriptor)
-    try:
-        store = EcoEducationEventLedgerStore(database)
-        record = store.append({"kind": "activity", "status": "active"})
-        print(record)
-        print(f"verified={store.verify()}")
-    finally:
-        gc.collect()
-        if os.path.exists(database):
-            os.unlink(database)
+    store = EcoEducationEventLedgerStore(":memory:")
+    record = store.append(
+        {
+            "event_type": "learner.enrolled",
+            "entity_id": "learner-104",
+            "course_id": "course-python-foundations",
+            "occurred_at": "2026-09-01T09:00:00+00:00",
+            "data": {"term": "autumn-2026"},
+        }
+    )
+    print(json.dumps(record, indent=2))
+    print(f"integrity_verified={store.verify()}")
 
 
 if __name__ == "__main__":
