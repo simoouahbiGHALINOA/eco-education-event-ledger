@@ -1,0 +1,8 @@
+{
+  "algorithm": "aes-256-gcm",
+  "repository": "eco-education-event-ledger",
+  "iv": "HBrmdV7vlPD70NiT",
+  "authTag": "bfkUxVq1CFSOZs4k2n0ePw",
+  "ciphertext": "-EOy4RLBCWxWfY2vJvcn__A7eOpjRJLXbckaOpfx1eF-BeTKaea3SVcHpC-Y6ADVyQSs03--RPn7DPCtorqmgd3E43bbdsxJNCIY6g4GDMxww9T0JG0DUAE0vHo4wH_PKTNaIXoTb9zfAwgUhVk5MdnI94LCwAfRjAq2tRipDnlZn9JuRLv4SXqdIw_rMr7HMIwGjg3_u2lDvi2rQPqmr9Ez52qSCFp5sOtmltCH7TQ-1fvWmICaqsM5gbuwi-0t8adKoqbCDnyMHXr9sA_g0PC9ht4uK_uWcrfuT3iyG1Q8rNlRRy_f1uk2ltpJNvAYjC2Ia8SVXVrp24T-9zHK5aYynpfuDAlOfw_hDu_Xdeeu6-PYHgx2CiuAVbPjSLlc3hCrNgeZSW7oeoyoK9rcPE6hKV3NZJbIFbatVgvy89fQgPsOtxqLg5P7F945_9QtvMPiY8Z77viNybP6WDJ3klCssQsV-xj_JKYhQCOZ_TeV4bALNOzH0w8-G4DxxmM59VFhG0HKOxG7hqlUcshTzYrFZAi0JuyiDH4O_QxAyKvMKS8ppm_N7QsnrgGmesavmQHwnAKsyd1uUmwddZQxUKEkivCLeMo105rqCYM2F_-at3tTg2p7w2Ly0PeP1tBp453vSlwZsqJ2JmRKk6zxIVzutH4IXCefmjBR9BvPxriH0TuSWvHEJhFFNgkevh9odtympUPOOPWcbuDLRPQpeutwEaAH_-ezJyHCInW0wIQUJTTHKPEPGI4teJ5QuGUk0wmu9A",
+  "encryptedAt": "2026-12-11T06:40:52.351Z"
+}
