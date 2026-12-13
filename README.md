@@ -75,13 +75,13 @@ for related projects and shared tooling.
 </div>
 
 <!-- ECO-SYS PROFILE START -->
-## 🎓 📚 📜 📒 🧰 🥜 🦖 Education Event Ledger
+## 🎓 Education Event Ledger
 
-**About:** Append-only academic and course events with validated payloads and tamper-evident SHA-256 integrity.
+**About 📚:** Append-only academic and course events with validated 📜 payloads and tamper-evident SHA-256 integrity. | ECO-SYS
 
-🔗 **Website:** [https://simoouahbighalinoa.github.io/eco-education-event-ledger/](https://simoouahbighalinoa.github.io/eco-education-event-ledger/)
+📒 **Website:** [https://simoouahbighalinoa.github.io/eco-education-event-ledger/](https://simoouahbighalinoa.github.io/eco-education-event-ledger/)
 
-💻 **Contribute:** Developers, researchers, educators, and community members are invited to explore, share feedback, improve documentation, and propose practical changes through issues and pull requests.
+**Contribute 🧰:** Developers, researchers, educators, and community members are invited to explore, share feedback, improve documentation, and propose practical changes through issues and pull requests. 🥜
 
-✨ **Guiding values:** Open collaboration | clear documentation | reliable, useful software.
+🦖 **Guiding values:** Open collaboration | clear documentation | reliable, useful software.
 <!-- ECO-SYS PROFILE END -->
